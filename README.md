@@ -1,6 +1,6 @@
 # Berkeley Lab Routing Simulation
 
-Discrete-event simulation of routing diagnostic-test orders across the UC Berkeley lab network (UHS Tang Center + four real Berkeley-area partner labs). Built for IEOR 156 — Service Operations, Spring 2026.
+Discrete-event simulation of routing diagnostic-test orders across the UC Berkeley lab network (UHS Tang Center + four real Berkeley-area partner labs). 
 
 The simulation compares three routing policies on mean turnaround time, p95 turnaround, queue wait, and urgent-test SLA compliance.
 
