@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+
+# Office lock files
+~$*
+
+# Slide deliverables (kept out of the code repo)
+*.pptx
+
+# Slide builders (deliverable tooling, not part of the simulation)
+build_slides.py
+build_example_slide.py
+build_results_slide.py
+build_recommendation_slide.py
